@@ -1,0 +1,8 @@
+# Local backups / scratch copies (superseded by git history)
+OLD/
+main.txt
+loud_norm.txt
+
+# Python
+__pycache__/
+*.pyc
